@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AR Tiny Shooter - Prototype</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="container">
+    <video id="localVideo" autoplay playsinline muted></video>
+    <video id="remoteVideo" autoplay playsinline class="small"></video>
+
+    <canvas id="hud"></canvas>
+
+    <div id="ui">
+      <div id="healthWrap">
+        <div id="myHealth" class="health">You: <span id="myHealthVal">100</span></div>
+        <div id="peerHealth" class="health">Them: <span id="peerHealthVal">100</span></div>
+      </div>
+
+      <div id="buttons">
+        <button id="host">Host Game</button>
+        <button id="join">Join Game</button>
+        <button id="shoot">SHOOT</button>
+      </div>
+
+      <div id="status">Status: <span id="statustext">idle</span></div>
+    </div>
+  </div>
+
+<script src="game.js"></script>
+</body>
+</html>
